@@ -1,0 +1,104 @@
+<Window x:Class="WpfApp7_3Shop.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Магазин" Height="600" Width="900">
+    <Grid Background="White">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="60"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        
+        <Grid Grid.Row="0">
+            <TextBlock Text="ашотик онлайн" FontSize="24" Margin="15,15,0,0" 
+                       HorizontalAlignment="Left" VerticalAlignment="Top"/>
+            <Button Content="Корзина" Width="100" Height="35" 
+                    HorizontalAlignment="Right" VerticalAlignment="Top" 
+                    Margin="0,12,15,0" Click="OpenCart_Click"/>
+        </Grid>
+        
+        <Grid Grid.Row="1" Margin="20">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            
+            <Border Grid.Row="0" Grid.Column="0" BorderBrush="Black" BorderThickness="1" Margin="5" Padding="10">
+                <StackPanel>
+                    <Image Source="Images/rtx4090.jpg" Height="120" Margin="0,0,0,8" Stretch="Uniform"/>
+                    <TextBlock Text="RTX 4090" FontSize="16" HorizontalAlignment="Center" Margin="0,0,0,5"/>
+                    <TextBlock Text="$1599" FontSize="14" HorizontalAlignment="Center" Margin="0,0,0,8"/>
+                    <Button Content="Купить" Click="Buy_Click" Tag="RTX 4090;1599"/>
+                </StackPanel>
+            </Border>
+            
+            <Border Grid.Row="0" Grid.Column="1" BorderBrush="Black" BorderThickness="1" Margin="5" Padding="10">
+                <StackPanel>
+                    <Image Source="Images/ddr5.jpg" Height="120" Margin="0,0,0,8" Stretch="Uniform"/>
+                    <TextBlock Text="DDR5 32GB" FontSize="16" HorizontalAlignment="Center" Margin="0,0,0,5"/>
+                    <TextBlock Text="$149" FontSize="14" HorizontalAlignment="Center" Margin="0,0,0,8"/>
+                    <Button Content="Купить" Click="Buy_Click" Tag="DDR5 32GB;149"/>
+                </StackPanel>
+            </Border>
+            
+            <Border Grid.Row="0" Grid.Column="2" BorderBrush="Black" BorderThickness="1" Margin="5" Padding="10">
+                <StackPanel>
+                    <Image Source="Images/ssd.jpg" Height="120" Margin="0,0,0,8" Stretch="Uniform"/>
+                    <TextBlock Text="SSD 2TB" FontSize="16" HorizontalAlignment="Center" Margin="0,0,0,5"/>
+                    <TextBlock Text="$199" FontSize="14" HorizontalAlignment="Center" Margin="0,0,0,8"/>
+                    <Button Content="Купить" Click="Buy_Click" Tag="SSD 2TB;199"/>
+                </StackPanel>
+            </Border>
+            
+            <Border Grid.Row="0" Grid.Column="3" BorderBrush="Black" BorderThickness="1" Margin="5" Padding="10">
+                <StackPanel>
+                    <Image Source="Images/monitor.jpg" Height="120" Margin="0,0,0,8" Stretch="Uniform"/>
+                    <TextBlock Text="Monitor 27&quot;" FontSize="16" HorizontalAlignment="Center" Margin="0,0,0,5"/>
+                    <TextBlock Text="$299" FontSize="14" HorizontalAlignment="Center" Margin="0,0,0,8"/>
+                    <Button Content="Купить" Click="Buy_Click" Tag="Monitor 27&quot;;299"/>
+                </StackPanel>
+            </Border>
+            
+            <Border Grid.Row="1" Grid.Column="0" BorderBrush="Black" BorderThickness="1" Margin="5" Padding="10">
+                <StackPanel>
+                    <Image Source="Images/ryzen.jpg" Height="120" Margin="0,0,0,8" Stretch="Uniform"/>
+                    <TextBlock Text="Ryzen 9 7950X" FontSize="16" HorizontalAlignment="Center" Margin="0,0,0,5"/>
+                    <TextBlock Text="$549" FontSize="14" HorizontalAlignment="Center" Margin="0,0,0,8"/>
+                    <Button Content="Купить" Click="Buy_Click" Tag="Ryzen 9 7950X;549"/>
+                </StackPanel>
+            </Border>
+            
+            <Border Grid.Row="1" Grid.Column="1" BorderBrush="Black" BorderThickness="1" Margin="5" Padding="10">
+                <StackPanel>
+                    <Image Source="Images/motherboard.jpg" Height="120" Margin="0,0,0,8" Stretch="Uniform"/>
+                    <TextBlock Text="Motherboard X670" FontSize="16" HorizontalAlignment="Center" Margin="0,0,0,5"/>
+                    <TextBlock Text="$329" FontSize="14" HorizontalAlignment="Center" Margin="0,0,0,8"/>
+                    <Button Content="Купить" Click="Buy_Click" Tag="Motherboard X670;329"/>
+                </StackPanel>
+            </Border>
+            
+            <Border Grid.Row="1" Grid.Column="2" BorderBrush="Black" BorderThickness="1" Margin="5" Padding="10">
+                <StackPanel>
+                    <Image Source="Images/psu.jpg" Height="120" Margin="0,0,0,8" Stretch="Uniform"/>
+                    <TextBlock Text="PSU 850W" FontSize="16" HorizontalAlignment="Center" Margin="0,0,0,5"/>
+                    <TextBlock Text="$129" FontSize="14" HorizontalAlignment="Center" Margin="0,0,0,8"/>
+                    <Button Content="Купить" Click="Buy_Click" Tag="PSU 850W;129"/>
+                </StackPanel>
+            </Border>
+            
+            <Border Grid.Row="1" Grid.Column="3" BorderBrush="Black" BorderThickness="1" Margin="5" Padding="10">
+                <StackPanel>
+                    <Image Source="Images/keyboard.jpg" Height="120" Margin="0,0,0,8" Stretch="Uniform"/>
+                    <TextBlock Text="Keyboard RGB" FontSize="16" HorizontalAlignment="Center" Margin="0,0,0,5"/>
+                    <TextBlock Text="$89" FontSize="14" HorizontalAlignment="Center" Margin="0,0,0,8"/>
+                    <Button Content="Купить" Click="Buy_Click" Tag="Keyboard RGB;89"/>
+                </StackPanel>
+            </Border>
+        </Grid>
+    </Grid>
+</Window>
